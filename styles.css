@@ -149,3 +149,9 @@ button:active {
 .selo.animar {
   animation: revelar 0.4s ease-out;
 }
+
+footer {
+  margin-top: 24px;
+  font-size: 0.75rem;
+  color: #8a8a8a;
+}
