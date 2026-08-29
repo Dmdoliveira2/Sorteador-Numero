@@ -32,6 +32,9 @@ btnSortear.addEventListener("click", function () {
 
   numerosDisponiveis.splice(indiceSorteado, 1);
 
+  selo.classList.remove("animar");
+  void selo.offsetWidth; // truque pra "reiniciar" a animação
+  selo.classList.add("animar");
   selo.textContent = numeroSorteado;
   textareaNumero.value = "Número sorteado!";
   listaHistorico.textContent += numeroSorteado + "-";
