@@ -4,6 +4,7 @@ const btnSortear = document.getElementById("btnSortear");
 const textareaNumero = document.getElementById("numero");
 const btnResetar = document.getElementById("btnResetar");
 const selo = document.getElementById("selo");
+const listaHistorico = document.getElementById("listaHistorico");
 
 let numerosDisponiveis = []; // aqui vamos guardar o "pool" de números
 
@@ -33,6 +34,7 @@ btnSortear.addEventListener("click", function () {
 
   selo.textContent = numeroSorteado;
   textareaNumero.value = "Número sorteado!";
+  listaHistorico.textContent += numeroSorteado + "-";
 });
 btnResetar.addEventListener("click", function () {
   numerosDisponiveis = [];
@@ -40,4 +42,9 @@ btnResetar.addEventListener("click", function () {
   textareaNumero.value = "";
   btnSortear.disabled = true;
   selo.textContent = "?";
+  listaHistorico.textContent = "";
 });
+
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js");
+}

@@ -11,6 +11,8 @@
       rel="stylesheet"
     />
     <title>Sorteador de Número</title>
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#141414" />
     <link rel="stylesheet" href="styles.css" />
     <script src="/script.js" defer></script>
   </head>
@@ -27,6 +29,10 @@
         <textarea name="numero" id="numero" readonly></textarea>
       </div>
       <div id="selo" class="selo">?</div>
+      <div class="historico">
+        <strong>Histórico:</strong>
+        <div id="listaHistorico"></div>
+      </div>
       <button id="btnSortear" disabled>Sortear Número</button>
       <button id="btnResetar">Resetar</button>
     </div>
