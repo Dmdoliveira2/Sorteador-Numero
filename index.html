@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="/img/favicon.svg" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Sorteador de Número</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <h1>Sorteador de Numero</h1>
+    <div class="container">
+      <div class="container-input">
+        <input
+          type="number"
+          id="quantidade"
+          placeholder="Quantidade de pessoas"
+        />
+        <button id="btnConfirmar">Confirmar</button>
+        <textarea name="numero" id="numero" readonly></textarea>
+      </div>
+      <div id="selo" class="selo">?</div>
+      <button id="btnSortear" disabled>Sortear Número</button>
+      <button id="btnResetar">Resetar</button>
+    </div>
+  </body>
+</html>
